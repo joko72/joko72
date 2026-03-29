@@ -40,7 +40,7 @@ Actualmente estoy fortaleciendo mis habilidades en desarrollo con un curso de **
 - **Frontend:** HTML5, CSS, Bootstrap.
 - **Integración:** Creación de aplicaciones web completas, conectando bases de datos con interfaces dinámicas.
 
-Esta formación se suma a mis estudios de Ingeniería en Ejecución Informática y administración de servidores Linux.
+Esta formación se suma a mis estudios de Ingeniería en Ejecución Informática** y administración de servidores Linux.
 ---
 📫 Contacto
 
